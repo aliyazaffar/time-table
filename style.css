@@ -1,0 +1,70 @@
+.head{
+    font-size: 600;
+    text-align: center;
+    color: black;
+    background-color: darkmagenta;
+    text-transform: uppercase;
+    padding: 10px;
+}
+.timetable{
+    border-collapse: separate;
+    border-spacing: 7px 2px;
+    padding: 40px;
+    margin: auto;
+    background-color: black;
+    
+}
+.timetable th, .timetable td{
+    padding: 5px;
+    background-color: rgba(185, 248, 148, 0.781);
+    border-radius: 10px;
+    margin: 20px;   
+    height: 5px;
+
+
+}
+ th:nth-child(1){
+    background-color: lightblue;
+}
+    th:nth-child(2){
+        background-color: lightgreen;
+    }
+    th:nth-child(3){
+        background-color: lightpink;
+    }
+    th:nth-child(4){
+        background-color: lightyellow;
+    }
+    th:nth-child(5){
+        background-color: lightgray;
+    }
+    th:nth-child(6){
+        background-color: lightcoral;
+    }
+    th:nth-child(7){
+        background-color: lightcyan;
+    }
+    td:nth-child(1){
+        background-color: lightblue;
+    }
+    td:nth-child(2){
+        background-color: lightgreen;
+    }
+    td:nth-child(3){
+        background-color: lightpink;
+    }
+    td:nth-child(4){
+        background-color: lightyellow;
+    }
+    td:nth-child(5){
+        background-color: lightgray;
+    }
+    td:nth-child(6){
+        background-color: lightcoral;
+    }
+    td:nth-child(7){
+        background-color: lightcyan;
+    }
+body{
+    background-color: rgba(240, 36, 104, 0.616);
+}
